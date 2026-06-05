@@ -22,7 +22,7 @@
           "builder": "@angular/build:application",
           "options": {
             "browser": "src/main.ts",
-            "outputPath": "dist/yuvraj-portfolio/browser",
+            "outputPath": "dist/yuvraj-portfolio",
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
