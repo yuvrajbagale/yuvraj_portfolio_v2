@@ -1,0 +1,59 @@
+<section id="certifications" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">credentials</span>
+      <h2 class="section-title">Certifications & <span class="gradient-text">Education</span></h2>
+      <p class="section-subtitle">Continuous learning — the key to staying ahead in tech.</p>
+    </div>
+
+    <div class="cred-grid">
+      <div class="certs-col reveal">
+        <h3 class="col-title">📜 Certifications</h3>
+        <div class="certs-list">
+          @for (cert of certifications; track cert.title) {
+            <div class="glass-card cert-card">
+              <span class="cert-icon" [style.background]="cert.color + '20'" [style.color]="cert.color">{{ cert.icon }}</span>
+              <div class="cert-info">
+                <h4 class="cert-title">{{ cert.title }}</h4>
+                <div class="cert-meta">
+                  <span class="cert-platform">{{ cert.platform }}</span>
+                  <span class="cert-year">{{ cert.year }}</span>
+                </div>
+              </div>
+              <div class="cert-badge">✓</div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="edu-col reveal">
+        <h3 class="col-title">🎓 Education</h3>
+        <div class="glass-card edu-card">
+          <div class="edu-icon">{{ education.icon }}</div>
+          <h4 class="edu-degree">{{ education.degree }}</h4>
+          <p class="edu-uni">{{ education.university }}</p>
+          <p class="edu-location">📍 {{ education.location }}</p>
+          <div class="edu-period">{{ education.period }}</div>
+        </div>
+
+        <div class="glass-card stats-card">
+          <h4 class="stats-title">Learning Journey</h4>
+          <div class="stats-items">
+            <div class="stat-item">
+              <span class="stat-val gradient-text">4</span>
+              <span class="stat-lbl">Udemy Certifications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val gradient-text">5+</span>
+              <span class="stat-lbl">Years of Learning</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val gradient-text">15+</span>
+              <span class="stat-lbl">Technologies Mastered</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

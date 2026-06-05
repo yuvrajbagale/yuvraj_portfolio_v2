@@ -1,0 +1,53 @@
+<section id="about" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">about me</span>
+      <h2 class="section-title">The Person Behind<br>the <span class="gradient-text">Code</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a <strong>Frontend Developer</strong> from Pune with 5+ years of hands-on experience
+          turning complex requirements into elegant, performant user interfaces. My journey started in
+          technical support at Lenovo, where I developed a deep understanding of how software impacts
+          real users — a perspective that shapes every line of code I write today.
+        </p>
+        <p>
+          At <strong>Aptara</strong>, I grew from a developer into a technical contributor, building
+          data visualization systems for 50,000+ users and pioneering a component library that cut
+          development time by 30%. Now at <strong>Innspark</strong>, I architect React and Angular
+          applications at scale, mentor junior developers, and drive CI/CD automation with GitHub Actions.
+        </p>
+        <p>
+          Beyond the technical, I'm passionate about mentoring, continuous learning (4 Udemy
+          certifications!), and building products that genuinely solve problems.
+        </p>
+        <div class="about-actions">
+          <a href="https://github.com/yuvrajbagale" target="_blank" class="btn-primary">GitHub ↗</a>
+          <a href="https://linkedin.com/in/yuvraj-bagale" target="_blank" class="btn-outline">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="highlights-grid reveal">
+          @for (h of highlights; track h.label) {
+            <div class="glass-card highlight-card">
+              <span class="h-icon">{{ h.icon }}</span>
+              <span class="h-value gradient-text">{{ h.value }}</span>
+              <span class="h-label">{{ h.label }}</span>
+            </div>
+          }
+        </div>
+        <div class="info-card glass-card reveal">
+          @for (item of info; track item.label) {
+            <div class="info-row">
+              <span class="info-label">{{ item.label }}</span>
+              <span class="info-value">{{ item.value }}</span>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

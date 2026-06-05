@@ -1,0 +1,40 @@
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="contact-wrapper reveal">
+      <div class="contact-left">
+        <span class="section-label">get in touch</span>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="contact-desc">
+          I'm currently <strong>open to new opportunities</strong>. Whether you're looking for a
+          Senior Frontend Developer, have an exciting project, or just want to connect —
+          my inbox is always open!
+        </p>
+        <div class="availability">
+          <span class="avail-dot"></span>
+          <span>Available for full-time roles & freelance projects</span>
+        </div>
+        <a href="mailto:yuvrajbagale123@gmail.com" class="btn-primary contact-cta">
+          <span>Say Hello</span>
+          <span>👋</span>
+        </a>
+      </div>
+
+      <div class="contact-right">
+        @for (contact of contacts; track contact.label) {
+          <a [href]="contact.href" target="_blank" class="glass-card contact-card">
+            <div class="contact-icon-wrap" [style.background]="contact.color + '15'" [style.color]="contact.color">
+              {{ contact.icon }}
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">{{ contact.label }}</span>
+              <span class="contact-value">{{ contact.value }}</span>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M7 7h10v10"/>
+            </svg>
+          </a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

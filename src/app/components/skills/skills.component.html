@@ -1,0 +1,25 @@
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">technical expertise</span>
+      <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+      <p class="section-subtitle">5+ years of hands-on experience across the full frontend stack and beyond.</p>
+    </div>
+
+    <div class="skills-grid">
+      @for (group of skillGroups; track group.category) {
+        <div class="glass-card skill-card reveal">
+          <div class="skill-header">
+            <span class="skill-icon" [style.color]="group.color">{{ group.icon }}</span>
+            <h3 class="skill-category">{{ group.category }}</h3>
+          </div>
+          <div class="skill-tags">
+            @for (skill of group.skills; track skill) {
+              <span class="tag">{{ skill }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

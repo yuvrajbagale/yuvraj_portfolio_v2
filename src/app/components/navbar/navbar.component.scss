@@ -1,0 +1,21 @@
+.navbar {
+  position: fixed; top: 0; width: 100%; z-index: 1000;
+  padding: 20px 0; transition: all 0.3s ease;
+  &.scrolled {
+    background: rgba(5,5,8,0.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { font-size: 22px; font-weight: 800; color: var(--text-primary); .dot { color: var(--accent); } }
+.nav-links { display: flex; gap: 4px; list-style: none; @media(max-width:900px){display:none;} }
+.nav-link { padding: 8px 12px; font-size: 13px; color: var(--text-secondary); font-weight: 500; transition: color 0.2s; &:hover{color:var(--text-primary);} }
+.nav-num { font-family: 'Fira Code',monospace; color: var(--accent); font-size: 11px; margin-right: 4px; }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.theme-btn { background: var(--bg-glass); border: 1px solid var(--border); border-radius: 50%; width: 36px; height: 36px; cursor: pointer; font-size: 15px; transition: all 0.2s; &:hover{border-color:var(--accent);transform:scale(1.1);} }
+.nav-cta { font-size: 13px; padding: 9px 20px; @media(max-width:900px){display:none;} }
+.hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; @media(max-width:900px){display:flex;} span{width:22px;height:2px;background:var(--text-primary);border-radius:2px;transition:all 0.3s;} &.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);} &.open span:nth-child(2){opacity:0;} &.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);} }
+.mobile-menu { display:none; @media(max-width:900px){display:flex;flex-direction:column;gap:12px;padding:0 24px;max-height:0;overflow:hidden;background:rgba(5,5,8,0.96);border-top:1px solid var(--border);transition:all 0.3s;&.open{max-height:500px;padding:20px 24px;}} }
+.mobile-link { font-size:15px;color:var(--text-secondary);padding:8px 0;border-bottom:1px solid var(--border);&:hover{color:var(--accent);} }

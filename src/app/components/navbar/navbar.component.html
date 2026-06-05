@@ -1,0 +1,25 @@
+<nav class="navbar" [class.scrolled]="scrolled()">
+  <div class="container nav-inner">
+    <a href="#home" class="nav-logo">YB<span class="dot">.</span></a>
+    <ul class="nav-links">
+      @for (item of navItems; track item.label; let i = $index) {
+        <li><a [href]="item.href" class="nav-link"><span class="nav-num">0{{ i+1 }}.</span>{{ item.label }}</a></li>
+      }
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-btn" (click)="themeService.toggle()">
+        {{ themeService.isDark() ? '☀️' : '🌙' }}
+      </button>
+      <a href="mailto:yuvrajbagale123@gmail.com" class="btn-primary nav-cta">Hire Me</a>
+      <button class="hamburger" (click)="toggleMenu()" [class.open]="menuOpen()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" [class.open]="menuOpen()">
+    @for (item of navItems; track item.label) {
+      <a [href]="item.href" class="mobile-link" (click)="closeMenu()">{{ item.label }}</a>
+    }
+    <a href="mailto:yuvrajbagale123@gmail.com" class="btn-primary">Hire Me</a>
+  </div>
+</nav>

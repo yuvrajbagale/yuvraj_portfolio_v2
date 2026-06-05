@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# production
+dist/
+
+# build output
+.angular/
+
+# environment variables
+.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# coverage reports
+coverage/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+ehthumbs.db
+Icon?
+
+# Optional: local Angular CLI config
+.angular-cli.json
